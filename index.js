@@ -9,7 +9,7 @@ app.get("/", (req, res) => {
 })
 
 app.get("/mani",(req,res)=>{
-    res.send("hi mani")
+    res.send("hi vardhan")
 })
 
 app.listen(PORT, () => {
